@@ -1,0 +1,28 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local planning notes & downloaded official references (never committed to git)
+PROJECT_PLAN.md
+cynaptics-induction-27.pdf
+reference/
+data/
+raw_sources/
+quarantine/
+checkpoints/
+runs/
+artifacts/
+
+# Submission archives & temporary reports
+submission.zip
+check_report.json
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# OS files
+.DS_Store

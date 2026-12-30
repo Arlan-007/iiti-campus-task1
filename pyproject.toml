@@ -1,0 +1,21 @@
+[project]
+name = "ind-task1"
+version = "0.1.0"
+description = "IIT Indore Campus Location Classification — From-Scratch CNNs (Task 1)"
+requires-python = "==3.12.*"
+dependencies = [
+    "huggingface-hub",
+    "jsonschema",
+    "numpy",
+    "pillow",
+    "psutil",
+    "pyyaml",
+    "torch",
+]
+
+[tool.uv]
+dev-dependencies = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
